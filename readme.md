@@ -43,12 +43,13 @@ If it returns a, they see the normal page.
 
 Next visits: the cookie already holds the result, so they get the same outcome every time.
 
-I have added a filter hook, which you add to your theme's functions.php (so you don't have to mess around in the plugin code).
-
 ## How to set the redirect subdomain
 
-This plugin uses a filter in order to avoid setting the redirect url in the plugin code.
+By default, visitors in group `b` are sent to `b.<your-domain>`. To use a different subdomain without editing the plugin code, add this filter to your theme's `functions.php`:
 
-<?php
+```php
+add_filter( 'abtr_target_url', function () {
+	return 'https://test.example.com';
+} );
+```
 
-add_filter('abtr_target_url', fn() => 'https://test.example.com');
