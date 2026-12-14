@@ -5,7 +5,7 @@
  * Description:  Redirect users for A-B testing purposes.
  * Version:      4.0.7
  * Plugin URI:   https://example.com/a-b-test-redirect
- * Author:       Tobias Hopp
+ * Author:       user3135691
  * Author URI:   https://example.com/
  * Text Domain:  a-b-test-redirect
  * Domain Path:  /languages/
